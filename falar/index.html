@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KK55LSQ3');</script>
+<!-- End Google Tag Manager -->
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1111388071726457');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1111388071726457&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-C4WBQGS74F"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-C4WBQGS74F');
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Falar com o atendimento | Botoclinic Pelotas</title>
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#687c58">
+<noscript><meta http-equiv="refresh" content="1; url=https://wa.me/5553981367377?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Botoclinic%20Pelotas%20e%20gostaria%20de%20agendar%20minha%20avalia%C3%A7%C3%A3o."></noscript>
+<style>
+  html,body{margin:0;height:100%;background:#faf7f2;color:#2b2b28;font-family:"Avenir Next","Avenir","Nunito Sans",system-ui,sans-serif}
+  main{min-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:24px;text-align:center}
+  img{height:20px;width:auto}
+  .spin{width:42px;height:42px;border-radius:50%;border:3px solid #e8eee2;border-top-color:#687c58;animation:r .8s linear infinite}
+  @keyframes r{to{transform:rotate(360deg)}}
+  p{margin:0;font-size:18px}
+  a{color:#fff;background:#687c58;font-weight:800;text-decoration:none;padding:16px 26px;border-radius:999px;font-size:16px}
+  small{color:#6b6b64;font-size:13px}
+</style>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KK55LSQ3"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<main>
+  <img src="/assets/logo-escuro.png" alt="Botoclinic">
+  <div class="spin" aria-hidden="true"></div>
+  <p>Abrindo o WhatsApp do atendimento...</p>
+  <a id="ir" href="https://wa.me/5553981367377?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Botoclinic%20Pelotas%20e%20gostaria%20de%20agendar%20minha%20avalia%C3%A7%C3%A3o.">Toque aqui se não abrir</a>
+  <small>Botoclinic Pelotas</small>
+</main>
+<script>
+(function(){
+  // Evento disparado com a pagina aberta: o envio nao se perde quando o WhatsApp abre.
+  var GRUPO = 'https://wa.me/5553981367377?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Botoclinic%20Pelotas%20e%20gostaria%20de%20agendar%20minha%20avalia%C3%A7%C3%A3o.';
+  var local = (new URLSearchParams(location.search)).get('local') || 'direto';
+  var chave = 'bc_lead_whatsapp';
+  var jaContou = false;
+  // so evita contar de novo em recarga/voltar logo em seguida (30s), sem travar novos testes
+  try { var ult = +sessionStorage.getItem(chave) || 0; jaContou = Date.now() - ult < 30000; sessionStorage.setItem(chave, String(Date.now())); } catch (e) {}
+  if (!jaContou) {
+    // Pixel na categoria saude: eventos padrao (Lead/Contact) sao bloqueados pelo Meta.
+    // Evento personalizado ContatoWhatsApp (confirmar no Gerenciador de Eventos > Gerencie o bloqueio de eventos).
+    if (window.fbq) fbq('trackCustom', 'ContatoWhatsApp');
+    if (window.gtag) gtag('event', 'generate_lead', { lead_source: 'WhatsApp atendimento', local: local, transport_type: 'beacon' });
+    (window.dataLayer = window.dataLayer || []).push({ event: 'whatsapp_lead', local: local });
+  }
+  // So abre o WhatsApp depois que o ContatoWhatsApp saiu de fato (o Pixel demora para carregar).
+  // Limite de 2,5s; se o Pixel nao carregar, manda o evento direto pela URL do Pixel.
+  var inicio = Date.now(), foi = false;
+  function saiu(re){
+    try { return performance.getEntriesByType('resource').some(function(e){ return re.test(e.name); }); }
+    catch (e) { return false; }
+  }
+  // ?teste=1 nao abre o WhatsApp: mostra na tela se o evento saiu (para conferir no celular)
+  var TESTE = /[?&]teste=1/.test(location.search);
+  function abrir(){
+    if (foi) return; foi = true;
+    if (!TESTE) return location.replace(GRUPO);
+    var pl = saiu(/facebook\.com\/tr\/?\?.*ev=ContatoWhatsApp/), g = saiu(/g\/collect/);
+    document.querySelector('main p').innerHTML = 'TESTE (não abre o WhatsApp)<br>Pixel ContatoWhatsApp: ' + (pl ? 'enviado ✅' : 'não enviado ❌')
+      + '<br>GA4: ' + (g ? 'enviado ✅' : 'não enviado ❌') + '<br>Tempo: ' + (Date.now() - inicio) + ' ms';
+    document.querySelector('.spin').style.display = 'none';
+  }
+  function reserva(){
+    var c = document.cookie.match(/_fbp=([^;]+)/), f = document.cookie.match(/_fbc=([^;]+)/);
+    var u = 'https://www.facebook.com/tr?id=1111388071726457&ev=ContatoWhatsApp&noscript=1&cd[local]=' + encodeURIComponent(local)
+      + (c ? '&fbp=' + c[1] : '') + (f ? '&fbc=' + f[1] : '') + '&dl=' + encodeURIComponent(location.href);
+    new Image().src = u;
+  }
+  var reservaUsada = false;
+  (function checar(){
+    var t = Date.now() - inicio;
+    var lead = jaContou || saiu(/facebook\.com\/tr\/?\?.*ev=ContatoWhatsApp/);
+    var ga = jaContou || saiu(/g\/collect.*en=generate_lead/) || t > 1500;
+    if (lead && ga && t > 400) return setTimeout(abrir, 150);
+    if (t > 2000 && !lead && !reservaUsada) { reservaUsada = true; reserva(); return setTimeout(abrir, 400); }
+    if (t > 2500) return abrir();
+    setTimeout(checar, 100);
+  })();
+})();
+</script>
+</body>
+</html>
