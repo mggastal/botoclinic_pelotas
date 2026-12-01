@@ -134,6 +134,10 @@ src="https://www.facebook.com/tr?id=1111388071726457&ev=PageView&noscript=1"
   footer{padding:30px 0 120px;font-size:14px;color:var(--muted);background:var(--creme-2)}
   footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justify-content:space-between}
   footer img{height:16px;width:auto;opacity:.75}
+  footer .credit{width:100%;display:flex;justify-content:center;margin-top:8px;padding-top:18px;border-top:1px solid var(--line)}
+  footer .dev{display:inline-flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.04em;color:var(--muted);text-decoration:none;opacity:.85;transition:opacity .3s}
+  footer .dev:hover{opacity:1}
+  footer .dev img{height:auto;width:110px;opacity:1}
 
   .sticky{position:fixed;left:0;right:0;bottom:0;z-index:20;padding:12px 16px calc(12px + env(safe-area-inset-bottom));
     background:linear-gradient(180deg,rgba(250,247,242,0),rgba(250,247,242,.95) 35%);transform:translateY(110%);transition:transform .4s var(--ease);display:none}
@@ -267,6 +271,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="wrap">
     <img src="assets/logo-escuro.png" alt="Botoclinic" width="259" height="31">
     <span>Botoclinic Pelotas. Imagens ilustrativas.</span>
+    <div class="credit">
+      <a class="dev" href="https://www.grigolettimidias.com.br/?utm_source=botoclinicpelotas&amp;utm_medium=site&amp;utm_campaign=botoclinicpelotas" target="_blank" rel="noopener">Desenvolvido por <img src="assets/grigoletti-midias.png" alt="Grigoletti Mídias" width="110" loading="lazy"></a>
+    </div>
   </div>
 </footer>
 
